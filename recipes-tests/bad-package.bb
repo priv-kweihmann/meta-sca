@@ -13,7 +13,7 @@ SRC_URI += "\
             https://raw.githubusercontent.com/priv-kweihmann/shellexeclist/4f2236770b7227e3654448a5377dd7f5547a29e1/testfiles/K01speech-dispatcher;subdir=source;name=shell \
             https://files.pythonhosted.org/packages/39/11/8076571afd97303dfeb6e466f27187ca4970918d4b36d5326725514d3ed3/Jinja2-3.0.1.tar.gz;subdir=source/jinja2;name=pypkg \
            "
-LIC_FILES_CHKSUM = "file://${SCA_LAYERDIR}/LICENSE;md5=a4a2bbea1db029f21b3a328c7a059172"
+LIC_FILES_CHKSUM = "file://${LAYERDIR_meta-sca}/LICENSE;md5=a4a2bbea1db029f21b3a328c7a059172"
 SRC_URI[shell.sha256sum] = "3f8b5e53d3383a9c75fe76a384c0f1c13291ae367b55bd7df3b5bb21f677e40e"
 SRC_URI[pypkg.sha256sum] = "703f484b47a6af502e743c9122595cc812b0271f661722403114f71a79d0f5a4"
 
@@ -111,3 +111,6 @@ inherit sca
 inherit python3-dir
 
 SCA_ENABLED_MODULES = "bitbake pkgqaenc licensecheck reuse scancode"
+
+inherit features_check
+REQUIRED_DISTRO_FEATURES = "scatest"

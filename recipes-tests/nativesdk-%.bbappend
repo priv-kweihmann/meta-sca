@@ -45,10 +45,10 @@ SCA_ENABLED_MODULES:remove:class-nativesdk = "${@oe.utils.ifelse(not bb.data.inh
 SCA_ENABLED_MODULES:remove:class-nativesdk = "${@oe.utils.ifelse(not bb.data.inherits_class('packagegroup', d), 'yamllint', '')}"
 
 # Run certain sca modules on our nativesdk recipes
-inherit ${@oe.utils.ifelse('/meta-sca/' in d.getVar('FILE') and not bb.data.inherits_class('packagegroup', d), 'sca', '')}
+inherit_defer ${@oe.utils.ifelse('/meta-sca/' in d.getVar('FILE') and not bb.data.inherits_class('packagegroup', d) and d.getVar('DISTRO') == 'scatest', 'sca', '')}
 
 # override the standard function here
-python do_sca_pkgqaenc:class-nativesdk() {
+python do_sca_pkgqaenc:scatest:class-nativesdk() {
     results = oe.utils.multiprocess_launch(do_sca_pkgqaenc_pkg_process, clean_split(d, "PACKAGES"), d, extraargs=(d,))
     cmd_output = "\n".join(results)
     cmd_output += do_sca_pkgqaenc_hashdog(d)

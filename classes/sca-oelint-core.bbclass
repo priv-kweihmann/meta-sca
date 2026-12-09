@@ -102,7 +102,7 @@ def do_sca_conv_oelint(d):
     sca_add_model_class_list(d, _findings)
     return sca_save_model_to_string(d)
 
-do_sca_oelint_core[vardepsexclude] += "BBFILE_COLLECTIONS BBINCLUDED"
+do_sca_oelint_core[vardepsexclude] += "BBINCLUDED"
 python do_sca_oelint_core() {
     import os
     import subprocess
@@ -135,7 +135,7 @@ python do_sca_oelint_core() {
     with open(_constantfile, "w") as o:
         json.dump(_contantcontent, o)
 
-    _layer_collection = [x.strip() for x in (d.getVar('BBFILE_COLLECTIONS') or '').split(' ') if x.strip()]
+    _layer_collection = (d.getVar('layerdata', False) or {}).keys()
 
     _args = ['nativepython3', '-m', 'oelint_adv']
     _args += ["--quiet"]

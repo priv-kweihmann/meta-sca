@@ -14,15 +14,9 @@ def sca_applicable(d, files):
     import os
     _allowed = [x for x in d.getVar("SCA_ALLOW_LAYER").split(" ") if x]
     _excluded = [x for x in d.getVar("SCA_SPARE_LAYER").split(" ") if x]
-    _all = _allowed or [x for x in d.getVar("BBFILE_COLLECTIONS").split(" ") if x]
+    _all = _allowed or [x for x in (d.getVar('layerdata', False) or {}).keys()]
     _all = [x for x in _all if x not in _excluded]
-    _layer = set()
-    for x in _all:
-        _tmp = d.getVar("BBFILE_PATTERN_{}".format(x))
-        if _tmp:
-            _tmp = _tmp.lstrip("^").rstrip("/") or ""
-            _tmp = os.path.abspath(_tmp)
-            _layer.add("^{}/".format(_tmp))
+    _layer = set(d.getVar(f'LAYERDIR_{x}') for x in _all if x)
     _exclude_dirs = [x for x in d.getVar("SCA_SPARE_DIRS").split(" ") if x]
     res = set()
     for f in files:
@@ -87,23 +81,12 @@ python sca_invoke_handler() {
         sca_mask_vars(d)
         return
     if d.getVar("SCA_ENABLE") == "1" and not sca_is_module_blocklisted(d, ""):
-        py2 = bb.data.inherits_class('pythonnative', d)
-        if py2:
-            # backup some value before invoking sca
-            py2_PYTHON = d.getVar("PYTHON")
-            py2_PYTHON_PN = d.getVar("PYTHON_PN")
-            py2_PYTHON_BASEVERSION = d.getVar("PYTHON_BASEVERSION")
         if bb.data.inherits_class('image', d) and d.getVar("SCA_AUTO_INH_ON_IMAGE") == "1":
-            BBHandler.inherit("sca-on-image", "sca", 1, d)
-            sca_on_image_init(d)
+            BBHandler.inherit("sca-on-image", d.getVar('FILE'), 1, d)
+            bb.utils.better_exec("sca_on_image_init(d)", {"d": d})
         elif not bb.data.inherits_class('image', d) and d.getVar("SCA_AUTO_INH_ON_RECIPE") == "1":
-            BBHandler.inherit("sca-on-recipe", "sca", 1, d)
-            sca_on_recipe_init(d)
-        if py2:
-            # Readd the original values of python2 to avoid confusion
-            d.setVar("PYTHON", py2_PYTHON)
-            d.setVar("PYTHON_PN", py2_PYTHON_PN)
-            d.setVar("PYTHON_BASEVERSION", py2_PYTHON_BASEVERSION)
+            BBHandler.inherit("sca-on-recipe", d.getVar('FILE'), 1, d)
+            bb.utils.better_exec("sca_on_recipe_init(d)", {"d": d})
     sca_mask_vars(d)
     sca_force_run(d)
 }

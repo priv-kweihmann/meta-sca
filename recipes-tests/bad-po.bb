@@ -14,3 +14,6 @@ S = "${UNPACKDIR}/${BPN}-${PV}/tests"
 inherit sca
 
 SCA_ENABLED_MODULES = "bitbake dennis msgcheck"
+
+inherit features_check
+REQUIRED_DISTRO_FEATURES = "scatest"

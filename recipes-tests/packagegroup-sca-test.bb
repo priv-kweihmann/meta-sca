@@ -10,3 +10,6 @@ PACKAGES = "\
 RDEPENDS:packagegroup-sca-test = "\
     bad-bitbake \
 "
+
+inherit features_check
+REQUIRED_DISTRO_FEATURES = "scatest"

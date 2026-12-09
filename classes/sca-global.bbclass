@@ -133,11 +133,10 @@ SCA_AVAILABLE_MODULES ?= "\
 SCA_ENABLED_MODULES := "${SCA_ENABLED_MODULES_${SCA_MODE_UPPER}}"
 
 SCA_HASHEXCLUDE_VARS = "\
-                        __SCA_DATAMODEL_STORAGE \
-                        SCA_DATAMODEL_STORAGE \
-                        SCA_LAYERDIR \
-                        SCA_SDKGEN_TASKS \
-                        "
+    _SCA_DATAMODEL_STORAGE \
+    SCA_DATAMODEL_STORAGE \
+    SCA_SDKGEN_TASKS \
+"
 
 # some global vardepexcludes
-LIC_FILES_CHKSUM[vardepsexclude] += "SCA_LAYERDIR"
+LIC_FILES_CHKSUM[vardepsexclude] += "LAYERDIR_meta-sca"

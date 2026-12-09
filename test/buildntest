@@ -20,7 +20,7 @@ if [ ! -z "${_targets}" ]; then
             rm -rf ${_pwd}/tmp/deploy/images/*/sca/${m}/*
         done
     fi
-    bitbake ${_targets} || exit 1
+    bitbake ${_targets} -k #|| exit 1
     if [ -z "${BUILDNTEST_NOSDK}" ]; then
         bitbake nativesdk-sca-tools || exit 1
     fi

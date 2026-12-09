@@ -27,3 +27,5 @@ ROOTFS_POSTPROCESS_COMMAND += "add_fake_secret"
 do_devshell[depends] += "${PN}:do_rootfs"
 
 TOOLCHAIN_HOST_TASK += "nativesdk-sca-tools"
+
+REQUIRED_DISTRO_FEATURES = "scatest"
