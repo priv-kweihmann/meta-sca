@@ -19,4 +19,9 @@ inherit pypi
 inherit python_flit_core
 inherit_defer native
 
+do_configure:prepend() {
+    # can be remove once this project actually releases ever again
+    sed -i 's#flit-core<4,>=3.2#flit-core>=3.2#g' ${S}/pyproject.toml
+}
+
 PYPI_PACKAGE = "consolekit"

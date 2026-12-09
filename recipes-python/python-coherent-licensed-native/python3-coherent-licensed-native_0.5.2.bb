@@ -8,4 +8,10 @@ inherit pypi
 inherit python_flit_core
 inherit_defer native
 
+do_configure:prepend() {
+    # Note: the sources linked in the project description to not show any of that
+    # I guess someone wanted to be clever again :-(
+    sed -i 's#flit-core >=3.11, <4#flit-core >=3.11#g' ${S}/pyproject.toml
+}
+
 PYPI_PACKAGE = "coherent_licensed"
