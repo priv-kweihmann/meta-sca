@@ -26,7 +26,7 @@ python do_cargo_fixup() {
                 try:
                     subprocess.check_output(f'cargo generate-lockfile --manifest-path={fullpath}', shell=True)
                 except subprocess.CalledProcessError as e:
-                    bb.warn(str(e))
+                    bb.info(str(e))
 }
 
 DEPENDS += "cargo-native"
