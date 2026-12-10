@@ -16,8 +16,8 @@ DEPENDS += "\
     python3-pytest-runner-native \
 "
 
-SRC_URI[md5sum] = "036bc89b7736e763411211f0ae409a54"
-SRC_URI[sha256sum] = "4c9176dc6c9f1b98b742195f01899b290369d5a27b4b41d1014c17f2f96b26f1"
+SRC_URI[md5sum] = "147bc7af4d803aef945c79b6f46a60b1"
+SRC_URI[sha256sum] = "6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"
 
 PYPI_PACKAGE = "pylint"
 
