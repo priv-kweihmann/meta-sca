@@ -8,7 +8,7 @@ DEPENDS += "python3-hatch-vcs-native"
 
 DEFAULT_PREFERENCE = "${SCA_DEFAULT_PREFERENCE}"
 
-SRC_URI[sha256sum] = "6926a3a70ae70dce1f3dfb5cf1fc984278cd163e78ec18ad2ed7fa4fabd8f281"
+SRC_URI[sha256sum] = "0114d634013e11ac92cc329b3a7d886c3506e98ddc7bb23c99b1782aacc8b8bd"
 
 PYPI_PACKAGE = "argcomplete"
 
