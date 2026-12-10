@@ -27,9 +27,9 @@ def shellcheck_arch_map(d):
 
 SRC_URI = "https://github.com/koalaman/shellcheck/releases/download/v${PV}/shellcheck-v${PV}.linux.${@shellcheck_arch_map(d)}.tar.xz;name=blob_${@shellcheck_arch_map(d)}"
 
-SRC_URI[blob_x86_64.sha256sum] = "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
-SRC_URI[blob_aarch64.sha256sum] = "12b331c1d2db6b9eb13cfca64306b1b157a86eb69db83023e261eaa7e7c14588"
-SRC_URI[blob_armv6hf.sha256sum] = "8afc50b302d5feeac9381ea114d563f0150d061520042b254d6eb715797c8223"
+SRC_URI[blob_x86_64.sha256sum] = "28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754"
+SRC_URI[blob_aarch64.sha256sum] = "67c620344c90f87fe229844d537bc45499c9e6bb93efeb136d0ccf05b6f51aed"
+SRC_URI[blob_armv6hf.sha256sum] = "ebefe1e1ec65f38e6679d8158e3f67bb5554415e8b2ff1e8252e5265bd7b2bef"
 
 UNPACKDIR ??= "${WORKDIR}/sources"
 S = "${UNPACKDIR}/shellcheck-v${PV}"
