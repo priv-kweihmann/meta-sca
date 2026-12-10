@@ -9,8 +9,8 @@ LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=ef9ea9bec729a33fef60ec5ef45edd22"
 
 PYPI_PACKAGE = "testfixtures"
 
-SRC_URI[md5sum] = "b5f3e814bc973f11ada31177cb64695a"
-SRC_URI[sha256sum] = "cc0108614f88ace8817b587bea06615bdd225fec392ed3de8afabff5d1ef21c7"
+SRC_URI[md5sum] = "1839582660ea61d55a916059d7e2230f"
+SRC_URI[sha256sum] = "021b3caf2b5c805edf361c7b25752f1221ac4273c8970aff6e379f8971029fe1"
 
 inherit pypi
 inherit python_hatchling
