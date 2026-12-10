@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.zip;srcoutput=golang.org/x/crypto;srcinput=golang.org/x/crypto@v0.59.0;downloadfilename=golang-org-x-crypto-0.59.0.zip;name=golang-org-x-crypto"
-SRC_URI[golang-org-x-crypto.sha256sum] = "b5cff645013a39d6b3348dce3c53eb452de71309f9a6831c5b12b3f8d6caf1d2"
+SRC_URI += "https://proxy.golang.org/golang.org/x/crypto/@v/v0.61.0.zip;srcoutput=golang.org/x/crypto;srcinput=golang.org/x/crypto@v0.61.0;downloadfilename=golang-org-x-crypto-0.61.0.zip;name=golang-org-x-crypto"
+SRC_URI[golang-org-x-crypto.sha256sum] = "65d1f92aa6115ad9e15e0e636e2ab81ec10e3975a91c648a42b63183cc2c0bc0"
 GOSRC_REMOVEDIRS += "golang.org/x/crypto/internal/wycheproof"
 
 GOSRC_LICENSE += "\
