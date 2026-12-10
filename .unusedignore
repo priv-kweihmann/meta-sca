@@ -1,6 +1,6 @@
 [
-    "dynamic-distro/",
-    "packagegroups/nativesdk-sca-tools.bb",
+    "recipes-images/",
+    "recipes-packagegroups/",
     "recipes-python/python-deprecated-native/",
     "recipes-python/python-github3-py-native/",
     "recipes-python/python-jwcrypto-native/",
@@ -12,7 +12,8 @@
     "recipes-python/python-tenacity-native/",
     "recipes-python/python-unidiff-native/",
     "recipes-python/python-uritemplate-native/",
-    "recipes-sca/rust-cargo-deny-native/",
     "recipes-sca-rules/sca-recipe-cargodeny-rules-native/",
-    "recipes-sca-rules/sca-recipe-clippy-rules-native/"
+    "recipes-sca-rules/sca-recipe-clippy-rules-native/",
+    "recipes-sca/rust-cargo-deny-native/",
+    "recipes-tests/"
 ]
