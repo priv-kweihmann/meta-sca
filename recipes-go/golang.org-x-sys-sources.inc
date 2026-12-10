@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip;srcoutput=golang.org/x/sys;srcinput=golang.org/x/sys@v0.50.0;downloadfilename=golang-org-x-sys-0.50.0.zip;name=golang-org-x-sys"
-SRC_URI[golang-org-x-sys.sha256sum] = "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+SRC_URI += "https://proxy.golang.org/golang.org/x/sys/@v/v0.51.0.zip;srcoutput=golang.org/x/sys;srcinput=golang.org/x/sys@v0.51.0;downloadfilename=golang-org-x-sys-0.51.0.zip;name=golang-org-x-sys"
+SRC_URI[golang-org-x-sys.sha256sum] = "10f9cb628114e11cc863455fadc93013e1b666dc99267c37eb9125dabab4b02c"
 
 GOSRC_LICENSE += "\
     BSD-3-Clause \
