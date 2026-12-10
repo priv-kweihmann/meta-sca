@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/mvdan.cc/sh/v3/@v/v3.14.1.zip;srcoutput=mvdan.cc/sh/v3;srcinput=mvdan.cc/sh/v3@v3.14.1;downloadfilename=mvdan-cc-sh-v3-3.14.1.zip;name=mvdan-cc-sh-v3"
-SRC_URI[mvdan-cc-sh-v3.sha256sum] = "744b518b28db4b256f88954b7f5461fe2d2822f6f5818b137887bf9713175e25"
+SRC_URI += "https://proxy.golang.org/mvdan.cc/sh/v3/@v/v3.15.0.zip;srcoutput=mvdan.cc/sh/v3;srcinput=mvdan.cc/sh/v3@v3.15.0;downloadfilename=mvdan-cc-sh-v3-3.15.0.zip;name=mvdan-cc-sh-v3"
+SRC_URI[mvdan-cc-sh-v3.sha256sum] = "5e71f180736bc811921f991f4320f5e10aad16d25cb084ebc4258055f8a508e5"
 
 GOSRC_LICENSE += "\
     BSD-3-Clause \
