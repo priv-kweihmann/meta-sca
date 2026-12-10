@@ -35,7 +35,7 @@ SCA_OELINT_EXTRA_LAYERS ?= "\
     yocto \
     yoctobsp \
 "
-SCA_OELINT_RELEASE ?= "${LAYERSERIES_COMPAT_core}"
+SCA_OELINT_RELEASE ?= "${LAYERSERIES_CORENAMES}"
 # check mode - fast or all
 SCA_OELINT_MODE ?= "fast"
 # Note: format is mirror:replacement without any ${} framing
@@ -78,8 +78,6 @@ def do_sca_conv_oelint(d):
                 try:
                     if d.getVar("SCA_OELINT_IGNORE_SPARED_LAYER") == "1":
                         if m.group("file") not in sca_applicable(d, [m.group("file")]):
-                            # if sca is not applicable skip here
-                            sca_log_note(d, f'{m.group("file")} is not applicable')
                             continue
                     g = sca_get_model_class(d,
                                             PackageName=package_name,
