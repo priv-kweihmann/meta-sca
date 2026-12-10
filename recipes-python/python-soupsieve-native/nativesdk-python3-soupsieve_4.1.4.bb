@@ -7,8 +7,8 @@ LIC_FILES_CHKSUM = "file://LICENSE.md;md5=74851a2f1e5c07496dcb452af6a6bf54"
 
 PYPI_PACKAGE = "soupsieve"
 
-SRC_URI[md5sum] = "c3772eb2166dc5cdca1f41ba98024563"
-SRC_URI[sha256sum] = "c6539a2638f26991463527337e39d630e3cbb86d024f52282a510535b8a7e09f"
+SRC_URI[md5sum] = "bf6514175bea6e4cd49b78a404847b88"
+SRC_URI[sha256sum] = "9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
 
 inherit pypi
 inherit python_hatchling
