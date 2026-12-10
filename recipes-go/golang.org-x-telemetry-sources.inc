@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20261118162831-00acfd773c25.zip;srcoutput=golang.org/x/telemetry;srcinput=golang.org/x/telemetry@v0.0.0-20261118162831-00acfd773c25;downloadfilename=golang-org-x-telemetry-0.0.0-20261118162831-00acfd773c25.zip;name=golang-org-x-telemetry"
-SRC_URI[golang-org-x-telemetry.sha256sum] = "42d8c0fad8126814c2a31e80c0c6dd67ea845d3dc73c1f87206108babbb449ec"
+SRC_URI += "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20261209163622-71384a4e5764.zip;srcoutput=golang.org/x/telemetry;srcinput=golang.org/x/telemetry@v0.0.0-20261209163622-71384a4e5764;downloadfilename=golang-org-x-telemetry-0.0.0-20261209163622-71384a4e5764.zip;name=golang-org-x-telemetry"
+SRC_URI[golang-org-x-telemetry.sha256sum] = "78aabdf4b32df2f242982089f023bf89fa772bb25b5a80a584cbc4c7126c0302"
 
 GOSRC_LICENSE += "\
     BSD-3-Clause \
