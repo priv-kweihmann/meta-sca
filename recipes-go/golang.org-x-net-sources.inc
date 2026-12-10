@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/golang.org/x/net/@v/v0.63.0.zip;srcoutput=golang.org/x/net;srcinput=golang.org/x/net@v0.63.0;downloadfilename=golang-org-x-net-0.63.0.zip;name=golang-org-x-net"
-SRC_URI[golang-org-x-net.sha256sum] = "e155ed7fbcd5c8b799daca68c0a7bdf31eb793bda052eda207d1faf25863fffc"
+SRC_URI += "https://proxy.golang.org/golang.org/x/net/@v/v0.65.0.zip;srcoutput=golang.org/x/net;srcinput=golang.org/x/net@v0.65.0;downloadfilename=golang-org-x-net-0.65.0.zip;name=golang-org-x-net"
+SRC_URI[golang-org-x-net.sha256sum] = "b3aebf558583782a18b000993e0c0c0322fd011db5170718cc4650a4c4dab36b"
 GOSRC_REMOVEDIRS += "golang.org/x/net/http2/h2demo"
 
 GOSRC_LICENSE += "\
