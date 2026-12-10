@@ -7,8 +7,8 @@ LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=7b5751ddd6b643203c31ff873051d069"
 
 PYPI_PACKAGE = "regex"
 
-SRC_URI[md5sum] = "92cbc053801c4990545ce74edc4ac63c"
-SRC_URI[sha256sum] = "2826a006b68acfd3ed5074433caafe21d7f9d026eb82cb856724a4a893a70915"
+SRC_URI[md5sum] = "24b3e58bbe3d92204251c2791790655f"
+SRC_URI[sha256sum] = "1fe00ea3db025f9e659ae54effd018fe88f24c4935794ed3a9444be7d7c45459"
 
 inherit pypi
 inherit python_setuptools_build_meta
