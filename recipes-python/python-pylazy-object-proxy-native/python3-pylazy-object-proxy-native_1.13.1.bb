@@ -9,8 +9,8 @@ DEPENDS += "python3-setuptools-scm-native"
 
 PYPI_PACKAGE = "lazy_object_proxy"
 
-SRC_URI[md5sum] = "377bc90dbba53769cb1fc652d97dc533"
-SRC_URI[sha256sum] = "ce34046cb021d69c72d05ddb83821ecfd4d2d0a5d43a93c5cd01c9e34779cf14"
+SRC_URI[md5sum] = "506b3ae38d9d3789e8e7e2e024061fcf"
+SRC_URI[sha256sum] = "e92e2ab8b239fba9aea66daed97ac2c0c6eeba237329032f1320c0cc2ad12714"
 
 inherit pypi
 inherit python_setuptools_build_meta
