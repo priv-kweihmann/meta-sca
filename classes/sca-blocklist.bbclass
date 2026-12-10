@@ -71,7 +71,7 @@ def sca_is_module_blocklisted(d, tool=None):
     matches = [x for x in (d.getVar("SCA_BLOCKLIST") or "").split(" ") if x]
     if tool:
         matches += [x for x in (d.getVarFlag("SCA_BLOCKLIST", tool.replace("-", "_")) or "").split(" ") if x]
-    _pns = [re.match(x, pn) for x in matches]
+    _pns = [re.match(f'^{x}$', pn) for x in matches]
     _def_deps = [x for x in d.getVar("BASE_DEFAULT_DEPS").split(" ")]
     _prov = [x for x in d.getVar("PROVIDES").split(" ")]
     return any(_pns + _intersect_lists_rpl(d, _def_deps, _prov))
