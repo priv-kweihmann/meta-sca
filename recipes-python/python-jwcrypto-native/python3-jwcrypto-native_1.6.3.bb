@@ -12,7 +12,7 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "jwcrypto"
 
-SRC_URI[sha256sum] = "a1e1570da5c2e35dbcd375ec1d2891a24de8eb35ee2c1fe8e91978efb72cfe90"
+SRC_URI[sha256sum] = "a1e7c6bfffc40c57e2994271834eed1ba87184b1c211a1c817a28ecc88b0f569"
 
 inherit pypi
 inherit setuptools3
