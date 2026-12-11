@@ -55,7 +55,7 @@ SCA_BLOCKLIST[xmllint] = ""
 SCA_BLOCKLIST[yamllint] = ""
 
 # insert a renamed copy of intersect_lists from sca-helpers
-# to avoid inclusing helpers module too early
+# to avoid including helpers module too early
 # as this pulls in additional dependencies even for
 # modules that shouldn't be touched
 def _intersect_lists_rpl(d, l1, l2):
@@ -68,10 +68,15 @@ def _intersect_lists_rpl(d, l1, l2):
 def sca_is_module_blocklisted(d, tool=None):
     import re
     pn = d.getVar("PN")
+    if pn.endswith('-nativesdk'):
+        # for yet unknown reasons {pn}-nativesdk names are generated
+        # while parsing. Those to not exist, hence block them all here
+        # so no references to tasks are created
+        return ['1']
     matches = [x for x in (d.getVar("SCA_BLOCKLIST") or "").split(" ") if x]
     if tool:
         matches += [x for x in (d.getVarFlag("SCA_BLOCKLIST", tool.replace("-", "_")) or "").split(" ") if x]
-    _pns = [re.match(f'^{x}$', pn) for x in matches]
-    _def_deps = [x for x in d.getVar("BASE_DEFAULT_DEPS").split(" ")]
-    _prov = [x for x in d.getVar("PROVIDES").split(" ")]
+    _pns = [x for x in matches if re.search(f'^{x}$', pn)]
+    _def_deps = [x for x in d.getVar("BASE_DEFAULT_DEPS").split(" ") if x]
+    _prov = [x for x in d.getVar("PROVIDES").split(" ") if x]
     return any(_pns + _intersect_lists_rpl(d, _def_deps, _prov))
