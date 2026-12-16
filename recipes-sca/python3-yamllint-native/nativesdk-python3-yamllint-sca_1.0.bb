@@ -10,7 +10,7 @@ PYPI_PACKAGE = "yamllint"
 
 inherit sca-description
 inherit_defer nativesdk
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 SCA_TOOL_DESCRIPTION = "yamllint"
 RDEPENDS:${PN}:class-nativesdk += "nativesdk-python3-yamllint"

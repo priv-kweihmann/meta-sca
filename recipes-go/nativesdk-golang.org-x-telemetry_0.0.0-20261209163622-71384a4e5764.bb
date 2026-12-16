@@ -16,7 +16,7 @@ EXTRA_DEPENDS += "\
 GO_IMPORT = "golang.org/x/telemetry"
 
 # needs CGO
-do_compile[noexec] = "1"
+do_compile[noexec] = True
 
 inherit gosrc
 inherit_defer nativesdk

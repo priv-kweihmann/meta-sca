@@ -142,7 +142,7 @@ def sca_on_recipe_init(d):
                            (d.getVar("SCA_TOOL_DESCRIPTION") or "doesnotexit") in key:
                             _tasks[key] = d.getVarFlag(key, "deps") or 0
                         # import but not run sca tasks in nativesdk/sca recipes
-                        d.setVarFlag(key, "noexec", "1")
+                        d.setVarFlag(key, "noexec", True)
             enabledModules.append(item)
     # SDKgen related settings
     d.setVar("SCA_SDKGEN_TASKS", " ".join(sca_sdkgen_sort_tasks(_tasks)))

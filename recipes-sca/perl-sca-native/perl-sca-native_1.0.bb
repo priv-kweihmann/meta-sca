@@ -13,8 +13,8 @@ inherit_defer native
 
 SCA_TOOL_DESCRIPTION = "perl"
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 FILES:${PN} += "${datadir}"
 

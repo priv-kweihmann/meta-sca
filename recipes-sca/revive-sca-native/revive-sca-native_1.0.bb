@@ -9,8 +9,8 @@ DEPENDS += "github.com-mgechev-revive-native"
 inherit sca-description
 inherit_defer native
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 SCA_TOOL_DESCRIPTION = "revive"
 

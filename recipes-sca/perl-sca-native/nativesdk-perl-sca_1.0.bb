@@ -12,7 +12,7 @@ inherit_defer nativesdk
 S = "${UNPACKDIR}"
 
 SCA_TOOL_DESCRIPTION = "perl"
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 FILES:${PN} += "${datadir}"
 RDEPENDS:${PN}:class-nativesdk += "nativesdk-perl"

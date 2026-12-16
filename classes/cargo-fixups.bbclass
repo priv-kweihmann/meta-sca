@@ -33,5 +33,5 @@ DEPENDS += "cargo-native"
 
 addtask do_cargo_fixup after do_patch before do_compile
 # nooelint: oelint.task.network
-do_cargo_fixup[network] = "1"
+do_cargo_fixup[network] = True
 do_cargo_fixup[doc] = "Creates .cargo-checksum.json files where missing"

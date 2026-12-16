@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file:///${LAYERDIR_meta-sca}/LICENSE;md5=a4a2bbea1db029f21b3
 inherit sca-description
 inherit_defer native
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 SCA_TOOL_DESCRIPTION = "jsonlint"

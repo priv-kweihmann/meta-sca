@@ -47,8 +47,8 @@ PACKAGECONFIG[use-fstring] = ",,python3-flake8-use-fstring-native"
 PACKAGECONFIG[variables-names] = ",,python3-flake8-variables-names-native"
 PACKAGECONFIG[wemake-python] = ",,python3-wemake-python-styleguide-native"
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 SCA_TOOL_DESCRIPTION = "flake8"
 

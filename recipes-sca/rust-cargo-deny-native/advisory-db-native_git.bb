@@ -7,13 +7,13 @@ SRC_URI = "git://github.com/rustsec/advisory-db;protocol=https;branch=main"
 # nooelint: oelint.vars.autorev
 SRCREV = "${AUTOREV}"
 
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 inherit allarch
 inherit_defer native
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install() {
     # cargo-deny uses some self-rolled hashing for url names, hence the weird number at the end

@@ -1336,7 +1336,7 @@ inherit_defer native
 # until we figured out how to trick cargo from bitbake
 # to NOT ******** attempt to refresh git dependencies
 # we need to enable networking in compile
-do_compile[network] = "1"
+do_compile[network] = True
 
 SRC_URI:append = " ${CRATES_LIST}"
 

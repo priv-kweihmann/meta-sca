@@ -108,7 +108,7 @@ python do_sca_cargodeny() {
         json.dump(cmd_output, o)
 }
 
-do_sca_cargodeny[network] = "1"
+do_sca_cargodeny[network] = True
 
 do_sca_cargodeny[vardeps] += "\
     SCA_CARGODENY_ADVISORIES_PATH \
@@ -140,7 +140,7 @@ do_sca_cargodeny_report[vardeps] += "\
 "
 
 # we need network for fetching the audit database
-do_sca_cargodeny[network] = "1"
+do_sca_cargodeny[network] = True
 do_sca_cargodeny[doc] = "Audit Rust/Cargo projects"
 do_sca_cargodeny_report[doc] = "Report findings of do_sca_cargodeny"
 addtask do_sca_cargodeny after do_compile before do_sca_tracefiles

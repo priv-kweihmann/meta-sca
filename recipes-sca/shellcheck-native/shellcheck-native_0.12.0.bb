@@ -34,9 +34,9 @@ SRC_URI[blob_armv6hf.sha256sum] = "ebefe1e1ec65f38e6679d8158e3f67bb5554415e8b2ff
 UNPACKDIR ??= "${WORKDIR}/sources"
 S = "${UNPACKDIR}/shellcheck-v${PV}"
 
-do_patch[noexec] = "1"
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_patch[noexec] = True
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 inherit sca-description
 inherit_defer native

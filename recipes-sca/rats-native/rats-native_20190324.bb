@@ -11,7 +11,7 @@ SRC_URI = "git://github.com/redNixon/rats.git;protocol=https;branch=master \
            file://0001-Makefile.in-respect-datarootdir.patch"
 
 SRCREV = "6bb2d62938156ecd16afb4ee4af9eeb98d9b5f06"
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 
 inherit autotools-brokensep

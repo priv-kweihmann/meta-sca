@@ -11,6 +11,6 @@ S = "${UNPACKDIR}"
 inherit sca-description
 inherit_defer nativesdk
 SCA_TOOL_DESCRIPTION = "clippy"
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 RDEPENDS:${PN}:class-nativesdk += "nativesdk-rust"

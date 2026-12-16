@@ -10,7 +10,7 @@ SRC_URI = "\
     file://0001-setup.py-add-entrypoint.patch \
 "
 SRCREV = "86b9395715c774d7454a0d663dcc59a1dff2f757"
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 inherit sca-description
 inherit setuptools3

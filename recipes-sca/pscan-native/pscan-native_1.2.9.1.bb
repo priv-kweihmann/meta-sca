@@ -15,7 +15,7 @@ inherit_defer native
 
 SCA_TOOL_DESCRIPTION = "pscan"
 
-do_configure[noexec] = "1"
+do_configure[noexec] = True
 
 do_compile() {
     oe_runmake

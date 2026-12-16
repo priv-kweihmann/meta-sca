@@ -8,7 +8,7 @@ LIC_FILES_CHKSUM = "file://../LICENSE;md5=17f3d09aae7e567139cf4c67db039584"
 SRC_URI = "git://github.com/Tencent/TscanCode.git;protocol=https;branch=master"
 
 SRCREV = "3e3b6b66a7e39283d99add581fb9d54ee80c48f5"
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 S = "${UNPACKDIR}/${BPN}-${PV}/trunk"
 

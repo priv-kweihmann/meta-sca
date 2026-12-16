@@ -19,7 +19,7 @@ EXTRA_DEPENDS += "\
 GO_IMPORT = "golang.org/x/tools"
 
 # needs CGO
-do_compile[noexec] = "1"
+do_compile[noexec] = True
 
 inherit gosrc
 inherit_defer native

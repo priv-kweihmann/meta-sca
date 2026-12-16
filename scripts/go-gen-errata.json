@@ -31,7 +31,7 @@
         ],
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "cloud.google.com/go/spanner": {
@@ -42,13 +42,13 @@
     "contrib.go.opencensus.io/exporter/stackdriver": {
         "recipeextra": [
             "# version is too far behind on cloud APIs - disable the compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "dmitri.shuralyov.com/gpu/mtl": {
         "recipeextra": [
             "# not a compileable package",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "fyne.io/fyne": {
@@ -61,7 +61,7 @@
         ],
         "recipeextra": [
             "# needs X11 EGL3 and more",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "fyne.io/fyne/v2": {
@@ -71,7 +71,7 @@
         ],
         "recipeextra": [
             "# needs X11 EGL3 and more",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "gioui.org": {
@@ -80,7 +80,7 @@
         ],
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "gioui.org/cpu": {
@@ -89,13 +89,13 @@
         ],
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "gioui.org/x": {
         "recipeextra": [
             "# needs cgo",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "git.sr.ht/~jackmordaunt/go-toast": {
@@ -106,7 +106,7 @@
     "git.wow.st/gmp/jni": {
         "recipeextra": [
             "# requires java headers",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/AndreasBriese/bbloom": {
@@ -234,7 +234,7 @@
         "recipeextra": [
             "UPSTREAM_CHECK_GITTAGREGEX = \"v(?P<pver>\\d+\\.\\d+\\.\\d+)\"",
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/microsoft/go-winio",
@@ -317,31 +317,31 @@
         ],
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/ajstarks/deck": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/ajstarks/fc": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/ajstarks/giocanvas": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/ajstarks/openvg": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/apache/beam": {
@@ -350,7 +350,7 @@
         ],
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/apache/beam/sdks/v2": {
@@ -402,7 +402,7 @@
     "github.com/cespare/xxhash/v2": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/circonus-labs/circonusllhist": {
@@ -438,7 +438,7 @@
     "github.com/coreos/go-systemd/v22": {
         "recipeextra": [
             "# recipe needs systemd header, which isn't available as a native recipe",
-            "do_compile[noexec] = \"1\"",
+            "do_compile[noexec] = True",
             "UPSTREAM_CHECK_GITHUB_TAGS = \"1\"",
             "UPSTREAM_CHECK_URI = \"https://github.com/coreos/go-systemd/tags\""
         ]
@@ -473,19 +473,19 @@
     "github.com/fyne-io/gl-js": {
         "recipeextra": [
             "# needs X11 EGL3 and more",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/fyne-io/mobile": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/gioui/uax": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/go-enry/go-license-detector/v4": {
@@ -506,13 +506,13 @@
         ],
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/go-gl/glfw/v3.3/glfw": {
         "recipeextra": [
             "# needs X11/Xlib.h",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/go-kit/kit": {
@@ -539,7 +539,7 @@
     "github.com/goccy/go-json": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/goki/freetype": {
@@ -558,14 +558,14 @@
     "github.com/gomodule/redigo": {
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ],
         "version": "1.8.4"
     },
     "github.com/gomodule/redigo/redis": {
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\"",
+            "do_compile[noexec] = True",
             "UPSTREAM_CHECK_GITTAGREGEX = \"v(?P<pver>1\\.\\d+\\.\\d+)\""
         ],
         "striplevel": 1,
@@ -587,13 +587,13 @@
         ],
         "recipeextra": [
             "# trillian integration is completely broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/google/flatbuffers": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/google/go-pkcs11": {
@@ -626,7 +626,7 @@
         "recipeextra": [
             "# who ever made that weird mix of test/internal and cross reference should get fired",
             "# version is simply not compilable",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/googleapis/enterprise-certificate-proxy": {
@@ -639,7 +639,7 @@
     "github.com/gopherjs/gopherjs": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/gorhill/cronexpr": {
@@ -668,7 +668,7 @@
     "github.com/hashicorp/serf": {
         "recipeextra": [
             "# standalone version is broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/hudl/fargo": {
@@ -721,14 +721,14 @@
     "github.com/microsoft/go-winio": {
         "recipeextra": [
             "# windows only",
-            "do_compile[noexec] = \"1\"",
+            "do_compile[noexec] = True",
             "UPSTREAM_CHECK_GITHUB_TAGS = \"1\""
         ]
     },
     "github.com/minio/c2goasm": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/montanaflynn/stats": {
@@ -754,13 +754,13 @@
     "github.com/npillmayer/schuko": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/npillmayer/uax": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/onsi/gomega": {
@@ -777,13 +777,13 @@
     "github.com/pelletier/go-toml": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/pelletier/go-toml/v2": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/pierrec/lz4": {
@@ -800,7 +800,7 @@
     "github.com/power-devops/perfstat": {
         "recipeextra": [
             "# fails with C source files not allowed when not using cgo or SWIG",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/pseudomuto/protokit": {
@@ -809,7 +809,7 @@
         ],
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "github.com/securego/gosec": {
@@ -864,7 +864,7 @@
     "github.com/yusufpapurcu/wmi": {
         "recipeextra": [
             "# fails with some very weird import error",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "go.etcd.io/etcd": {
@@ -876,7 +876,7 @@
         ],
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "go.etcd.io/etcd/client/v2": {
@@ -898,25 +898,25 @@
     "golang.org/x/exp": {
         "recipeextra": [
             "# needs GLES3/gl3.h",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "golang.org/x/exp/shiny": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "golang.org/x/exp/typeparams": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "golang.org/x/mobile": {
         "recipeextra": [
             "# needs GLES3/gl3.h",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "golang.org/x/net": {
@@ -927,7 +927,7 @@
     "golang.org/x/telemetry": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "golang.org/x/tools": {
@@ -936,7 +936,7 @@
         ],
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "gonum.org/v1/gonum": {
@@ -950,7 +950,7 @@
     "gonum.org/v1/plot": {
         "recipeextra": [
             "# fails to compile",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "google.golang.org/api": {
@@ -969,7 +969,7 @@
     "google.golang.org/grpc": {
         "recipeextra": [
             "# version is somehow broken",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "google.golang.org/protobuf": {
@@ -980,7 +980,7 @@
         ],
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ]
     },
     "gopkg.in/inconshreveable/log15.v2": {
@@ -996,7 +996,7 @@
     "honnef.co/go/tools": {
         "recipeextra": [
             "# needs CGO",
-            "do_compile[noexec] = \"1\""
+            "do_compile[noexec] = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/dominikh/go-tools",
