@@ -27,7 +27,6 @@ do_install:append() {
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-core \
     nativesdk-python3-crypt \
-    nativesdk-python3-datetime \
     nativesdk-python3-json \
     nativesdk-python3-logging \
     nativesdk-python3-multiprocessing \

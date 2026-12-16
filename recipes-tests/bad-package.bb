@@ -55,7 +55,6 @@ FILES:${PN}-script = "${bindir}/test-1.sh"
 FILES:${PN}-strangepath = "/opt/bin/"
 RDEPENDS:${PN}-strangepath += "\
     python3-asyncio \
-    python3-audio \
     python3-codecs \
     python3-compile \
     python3-compression \
@@ -63,7 +62,6 @@ RDEPENDS:${PN}-strangepath += "\
     python3-crypt \
     python3-ctypes \
     python3-curses \
-    python3-datetime \
     python3-db \
     python3-debugger \
     python3-difflib \
@@ -71,7 +69,6 @@ RDEPENDS:${PN}-strangepath += "\
     python3-email \
     python3-fcntl \
     python3-html \
-    python3-image \
     python3-io \
     python3-json \
     python3-logging \
@@ -84,22 +81,18 @@ RDEPENDS:${PN}-strangepath += "\
     python3-netclient \
     python3-netserver \
     python3-numbers \
-    python3-pickle \
     python3-plistlib \
     python3-pprint \
     python3-profile \
     python3-pydoc \
     python3-resource \
-    python3-shell \
     python3-sqlite3 \
     python3-stringold \
     python3-syslog \
-    python3-terminal \
     python3-tests \
     python3-threading \
     python3-tkinter \
     python3-unittest \
-    python3-unixadmin \
     python3-venv \
     python3-xml \
     python3-xmlrpc \

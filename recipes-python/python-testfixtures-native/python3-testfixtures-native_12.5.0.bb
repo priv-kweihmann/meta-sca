@@ -18,7 +18,6 @@ inherit_defer native
 
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-core \
-    nativesdk-python3-datetime \
     nativesdk-python3-difflib \
     nativesdk-python3-io \
     nativesdk-python3-logging \

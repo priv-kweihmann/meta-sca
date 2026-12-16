@@ -23,6 +23,5 @@ RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-json \
     nativesdk-python3-logging \
     nativesdk-python3-setuptools \
-    nativesdk-python3-shell \
     nativesdk-python3-unittest \
 "

@@ -19,13 +19,11 @@ inherit_defer nativesdk
 
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-core \
-    nativesdk-python3-datetime \
     nativesdk-python3-gitdb \
     nativesdk-python3-io \
     nativesdk-python3-logging \
     nativesdk-python3-mmap \
     nativesdk-python3-netclient \
-    nativesdk-python3-shell \
     nativesdk-python3-stringold \
     nativesdk-python3-tests \
     nativesdk-python3-unixadmin \

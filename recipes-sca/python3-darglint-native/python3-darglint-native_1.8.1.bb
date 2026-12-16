@@ -24,7 +24,6 @@ PIP_INSTALL_PACKAGE = "darglint"
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-asyncio \
     nativesdk-python3-core \
-    nativesdk-python3-datetime \
     nativesdk-python3-flake8 \
     nativesdk-python3-json \
     nativesdk-python3-logging \

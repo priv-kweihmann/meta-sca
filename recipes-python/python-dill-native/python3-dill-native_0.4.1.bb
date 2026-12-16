@@ -18,7 +18,6 @@ RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-compression \
     nativesdk-python3-core \
     nativesdk-python3-crypt \
-    nativesdk-python3-datetime \
     nativesdk-python3-doctest \
     nativesdk-python3-io \
     nativesdk-python3-json \
@@ -26,9 +25,7 @@ RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-math \
     nativesdk-python3-netclient \
     nativesdk-python3-numbers \
-    nativesdk-python3-pickle \
     nativesdk-python3-pprint \
-    nativesdk-python3-shell \
     nativesdk-python3-stringold \
     nativesdk-python3-tests \
     nativesdk-python3-xml \

@@ -45,9 +45,7 @@ RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-mypy-extensions \
     nativesdk-python3-netclient \
     nativesdk-python3-pathspec \
-    nativesdk-python3-pickle \
     nativesdk-python3-pytest \
-    nativesdk-python3-shell \
     nativesdk-python3-stringold \
     nativesdk-python3-tests \
     nativesdk-python3-threading \

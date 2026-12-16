@@ -15,6 +15,5 @@ DEFAULT_PREFERENCE = "${SCA_DEFAULT_PREFERENCE}"
 SRC_URI[sha256sum] = "264507556cd8b8c8e7c6ee037cdf443a463f03f4c958e57195e3d369711b8ff6"
 
 RDEPENDS:${PN}:class-nativesdk += "\
-    nativesdk-python3-datetime \
     nativesdk-python3-stringold \
 "
