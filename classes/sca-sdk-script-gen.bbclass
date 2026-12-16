@@ -81,7 +81,7 @@ def sdkgen_reverse_expand_python(dc, _function, _overrides):
         # - d.getVarFlag pattern --> expand them
         for m in re.finditer(r'd\.getVarFlag\("*(?P<var>[A-Z_0-9]+)"*,\s+(?P<val>.*?)\)', _funccode, re.MULTILINE):
             val = dc.getVarFlag(m.group('var'), m.group('val')) or ""
-            if not val.startswith('"'):
+            if m.group("val") not in ["False", "True"] and not val.startswith('"'):
                 val = '"' + val + '"'
             _funccode = _funccode.replace(m.group(0), val)
         # - clean_split(...) pattern --> expand them
