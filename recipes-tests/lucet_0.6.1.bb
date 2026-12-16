@@ -996,7 +996,7 @@ do_install() {
     :
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 inherit features_check
 REQUIRED_DISTRO_FEATURES = "scatest"

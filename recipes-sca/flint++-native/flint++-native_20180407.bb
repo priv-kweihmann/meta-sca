@@ -17,7 +17,7 @@ inherit_defer native
 SCA_TOOL_DESCRIPTION = "flint"
 
 ## we don't need debug packages
-INHIBIT_PACKAGE_DEBUG_SPLIT = "1"
+INHIBIT_PACKAGE_DEBUG_SPLIT = True
 
 do_compile() {
     cd ${B}/flint

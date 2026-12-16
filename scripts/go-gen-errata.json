@@ -112,7 +112,7 @@
     "github.com/AndreasBriese/bbloom": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/AndreasBriese/bbloom",
@@ -126,7 +126,7 @@
     "github.com/BurntSushi/xgb": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/BurntSushi/xgb",
@@ -135,7 +135,7 @@
     "github.com/CloudyKit/fastprinter": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/CloudyKit/fastprinter",
@@ -173,7 +173,7 @@
     "github.com/Joker/hpp": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/Joker/hpp",
@@ -190,7 +190,7 @@
     "github.com/Kodeworks/golang-image-ico": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/Kodeworks/golang-image-ico",
@@ -246,7 +246,7 @@
             "GOSRC_REMOVEDIRS += \"github.com/ProtonMail/go-crypto/openpgp/integration_tests\""
         ],
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/ProtonMail/go-crypto",
@@ -263,7 +263,7 @@
     "github.com/Shopify/goreferrer": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/Shopify/goreferrer",
@@ -283,7 +283,7 @@
     "github.com/StackExchange/wmi": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/StackExchange/wmi",
@@ -300,7 +300,7 @@
     "github.com/acomagu/bufpipe": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/acomagu/bufpipe",
@@ -820,7 +820,7 @@
     "github.com/shurcooL/httpfs": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/shurcooL/httpfs",
@@ -829,7 +829,7 @@
     "github.com/shurcooL/httpgzip": {
         "branch": "master",
         "recipeextra": [
-            "UPSTREAM_CHECK_COMMITS = \"1\""
+            "UPSTREAM_CHECK_COMMITS = True"
         ],
         "striplevel": 1,
         "url": "git://github.com/shurcooL/httpgzip",

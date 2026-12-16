@@ -50,7 +50,7 @@ def sca_force_run(d):
             if not _force_run:
                 d.delVarFlag(e, "nostamp")
             else:
-                d.setVarFlag(e, "nostamp", "1")
+                d.setVarFlag(e, "nostamp", True)
 
 addhandler sca_invoke_handler
 sca_invoke_handler[eventmask] = "bb.event.RecipePreFinalise"

@@ -40,4 +40,4 @@ do_install:append() {
 FILES:${PN}:append = " ${datadir}"
 
 PROVIDES:class-nativesdk += "${PN}"
-ALLOW_EMPTY:${PN}:class-nativesdk = "1"
+ALLOW_EMPTY:${PN}:class-nativesdk = True
